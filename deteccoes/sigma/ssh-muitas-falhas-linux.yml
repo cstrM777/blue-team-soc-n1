@@ -1,0 +1,23 @@
+title: Muitas falhas de senha SSH seguidas de sucesso (conceito)
+id: 6b0f3c2a-0a1e-4c55-9d11-5a0b7e1a0005
+status: experimental
+description: Regra conceitual. Falhas "Failed password" seguidas de "Accepted" do mesmo IP. A correlação (contagem por janela de tempo) deve ser feita no seu SIEM.
+author: Kit Blue Team SOC N1
+date: 2026/12/23
+tags:
+  - attack.credential_access
+  - attack.t1110
+logsource:
+  product: linux
+  service: auth
+detection:
+  falha:
+    - 'Failed password'
+    - 'Invalid user'
+  sucesso:
+    - 'Accepted password'
+    - 'Accepted publickey'
+  condition: falha or sucesso
+falsepositives:
+  - Usuário digitando a senha errada
+level: medium

@@ -1,0 +1,7 @@
+# IOCs de EXEMPLO (laboratório). Um por linha.
+192.168.45.132
+shell.aspx
+svcbackup
+WindowsTelemetry
+_vti_
+%E2%80%9C

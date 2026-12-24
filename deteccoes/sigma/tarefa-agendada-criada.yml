@@ -1,0 +1,19 @@
+title: Tarefa agendada criada (evento 4698)
+id: 6b0f3c2a-0a1e-4c55-9d11-5a0b7e1a0003
+status: experimental
+description: Criação de tarefa agendada — técnica comum de persistência. Verifique autor, comando e pasta.
+author: Kit Blue Team SOC N1
+date: 2026/12/23
+tags:
+  - attack.persistence
+  - attack.t1053.005
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4698
+  condition: selection
+falsepositives:
+  - Instaladores e rotinas de TI
+level: medium

@@ -1,0 +1,33 @@
+title: Processo web (IIS) iniciando shell ou compilador
+id: 6b0f3c2a-0a1e-4c55-9d11-5a0b7e1a0001
+status: experimental
+description: w3wp.exe criando cmd, powershell, csc ou vbc. Indica possível RCE/web shell (ex. NemesIIS).
+references:
+  - https://attack.mitre.org/techniques/T1505/003/
+author: Kit Blue Team SOC N1
+date: 2026/12/23
+tags:
+  - attack.persistence
+  - attack.t1505.003
+  - attack.execution
+  - attack.t1059
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_parent:
+    ParentImage|endswith: '\w3wp.exe'
+  selection_child:
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+      - '\pwsh.exe'
+      - '\csc.exe'
+      - '\vbc.exe'
+      - '\whoami.exe'
+      - '\net.exe'
+      - '\net1.exe'
+  condition: selection_parent and selection_child
+falsepositives:
+  - Aplicações ASP.NET legítimas que compilam código em tempo de execução (csc/vbc) — valide por aplicação
+level: high

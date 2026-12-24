@@ -1,0 +1,13 @@
+# saídas geradas pelos scripts
+Saida_IIS_*/
+Triagem_*/
+triagem_*/
+logs_preservados_*/
+*.enc
+hashes.csv
+conexoes.csv
+bloqueios_soc.log
+linha_do_tempo_iis.csv
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,22 @@
+title: Log de segurança ou sistema apagado (1102 / 104)
+id: 6b0f3c2a-0a1e-4c55-9d11-5a0b7e1a0004
+status: experimental
+description: Limpeza de logs de eventos, comum em evasão de defesa. Escale sempre.
+author: Kit Blue Team SOC N1
+date: 2026/12/23
+tags:
+  - attack.defense_evasion
+  - attack.t1070.001
+logsource:
+  product: windows
+detection:
+  security_cleared:
+    EventID: 1102
+    Channel: Security
+  system_cleared:
+    EventID: 104
+    Channel: System
+  condition: security_cleared or system_cleared
+falsepositives:
+  - Manutenção planejada (raro; exija chamado)
+level: high

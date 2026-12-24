@@ -1,0 +1,19 @@
+title: Conta local criada (evento 4720)
+id: 6b0f3c2a-0a1e-4c55-9d11-5a0b7e1a0002
+status: experimental
+description: Criação de conta de usuário. Em servidor web ou fora de mudança aprovada é suspeito.
+author: Kit Blue Team SOC N1
+date: 2026/12/23
+tags:
+  - attack.persistence
+  - attack.t1136.001
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4720
+  condition: selection
+falsepositives:
+  - Criação de contas por TI com chamado de mudança
+level: medium
