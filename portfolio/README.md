@@ -17,7 +17,7 @@ Aqui você **pratica em laboratório** (VMs suas, isoladas) e **monta o seu port
 | 07 | [Projeto final: relatório de incidente](laboratorios/lab-07-projeto-final.md) | ⭐⭐⭐ | 3–4 h | Unir tudo num caso publicável |
 
 ## Meu progresso (copie para o seu repositório e marque)
-- [ ] Lab 00 · [ ] Lab 01 · [ ] Lab 02 · [ ] Lab 03 · [ ] Lab 04 · [ ] Lab 05 · [ ] Lab 06 · [ ] Lab 07
+- [ ] Lab 00 · [ ] Lab 01 · [ ] Lab 02 · [x] Lab 03 · [ ] Lab 04 · [ ] Lab 05 · [ ] Lab 06 · [ ] Lab 07
 
 ## O que publicar no seu portfólio
 Veja [`como-montar-portfolio.md`](como-montar-portfolio.md). Modelos: [`casos/modelo/modelo-caso.md`](casos/modelo/modelo-caso.md) · exemplo: [`casos/modelo/caso-iisbleed.md`](casos/modelo/caso-iisbleed.md).
