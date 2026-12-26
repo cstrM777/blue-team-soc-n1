@@ -3,7 +3,7 @@
 Recrutadores querem ver **como você pensa**, não só certificados. Cada item do portfolio = 1 pasta ou 1 arquivo curto.
 
 ## O que publicar (ordem de impacto)
-1. **Casos investigados** (lab): problema → evidências → conclusão → linha do tempo → recomendação. Use `casos/modelo-caso.md`. Exemplo pronto: `casos/caso-iisbleed.md`.
+1. **Casos investigados** (lab): problema → evidências → conclusão → linha do tempo → recomendação. Use `casos/modelo/modelo-caso.md`. Exemplo pronto: `casos/modelo/caso-iisbleed.md`.
 2. **Scripts seus** com README, exemplo de saída e aviso de uso autorizado.
 3. **Regras de detecção** (Sigma/KQL/SPL) com o ataque que cada uma pega e como testou.
 4. **Playbooks** próprios, mapeados ao MITRE ATT&CK.

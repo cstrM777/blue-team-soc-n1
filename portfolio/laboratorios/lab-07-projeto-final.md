@@ -16,7 +16,7 @@ Use o caso fictício do Lab 03 (`exemplos/iis_log_exemplo_FICTICIO.log`) **ou** 
 6. **Relatar:** preencha `templates/relatorio-incidente.md` e a passagem de turno `templates/passagem-de-turno.md`.
 7. **Detecção nova:** escreva (ou adapte de `deteccoes/sigma/`) **uma regra** que teria pego o ataque mais cedo.
 8. **Mapear MITRE** (`ataque-vs-defesa/ataque-vs-defesa.md`).
-9. Publique em `portfolio/casos/` do **seu** repositório, usando `casos/modelo-caso.md`.
+9. Publique em `portfolio/casos/` do **seu** repositório, usando `casos/modelo/modelo-caso.md`.
 
 ## Critérios de avaliação (autoavaliação)
 - [ ] Linha do tempo em UTC, sem buracos · [ ] Evidências com hash · [ ] IoCs listados · [ ] Severidade justificada

@@ -20,7 +20,7 @@ Aqui você **pratica em laboratório** (VMs suas, isoladas) e **monta o seu port
 - [ ] Lab 00 · [ ] Lab 01 · [ ] Lab 02 · [ ] Lab 03 · [ ] Lab 04 · [ ] Lab 05 · [ ] Lab 06 · [ ] Lab 07
 
 ## O que publicar no seu portfólio
-Veja [`como-montar-portfolio.md`](como-montar-portfolio.md). Modelos: [`casos/modelo-caso.md`](casos/modelo-caso.md) · exemplo: [`casos/caso-iisbleed.md`](casos/caso-iisbleed.md).
+Veja [`como-montar-portfolio.md`](como-montar-portfolio.md). Modelos: [`casos/modelo/modelo-caso.md`](casos/modelo/modelo-caso.md) · exemplo: [`casos/modelo/caso-iisbleed.md`](casos/modelo/caso-iisbleed.md).
 
 ## Regras para todo laboratório
 1. VM com **snapshot** antes de começar; rede **host-only/interna**.
