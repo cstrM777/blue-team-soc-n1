@@ -1,6 +1,6 @@
 # Relatório de Incidente — Servidor IIS (NemesIIS, caso de laboratório)
 
-**ID:** INC-LAB-001 · **Severidade:** Alta (proposta) · **Status:** Aberto (escalado ao N2)
+**ID:** LAB-03 · **Severidade:** Alta (proposta) · **Status:** Aberto (escalado ao N2)
 **Analista:** Marcelo Castro (N1) · **Data de abertura (UTC):** 2026-12-25 23:20 · **Fuso das máquinas:** UTC (logs do IIS)
 
 > Caso de laboratório com log fictício (`exemplos/iis_log_exemplo_FICTICIO.log`). Nenhum dado real.
