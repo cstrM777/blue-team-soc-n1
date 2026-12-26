@@ -2,4 +2,4 @@
 
 | Caso | Resumo | Arquivos |
 |---|---|---|
-| INC-LAB-001 | IIS comprometido (NemesIIS), laboratório com log fictício | [Relatório (md)](INC-LAB-001-relatorio.md) · [Relatório (PDF)](INC-LAB-001-relatorio.pdf) · [Linha do tempo (CSV)](INC-LAB-001-linha-do-tempo.csv) |
+| LAB-03 | IIS comprometido (NemesIIS), laboratório com log fictício | [Relatório (md)](LAB-03-relatorio.md) · [Relatório (PDF)](LAB-03-relatorio.pdf) · [Linha do tempo (CSV)](LAB-03-linha-do-tempo.csv) |
